@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Calistoga:wght@400&display=swap");
+@import "tailwindcss";
+
+:root {
+  --default-bg-color: #101010;
+  --clear-skies-bg-color: #3685d8;
+  --cloudy-bg-color: #6d6767;
+}
+
+body {
+  background-color: var(--default-bg-color);
+  color: #ffffff;
+  font-family: Calistoga, "Courier New", Courier, monospace;
+}
+
+body.cloud {
+  background-color: var(--cloudy-bg-color);
+}
+
+body.clear {
+  background-color: var(--clear-skies-bg-color);
+}
